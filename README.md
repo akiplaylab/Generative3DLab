@@ -25,6 +25,6 @@ Research and experiments in AI-generated 3D assets and modeling workflows.
 
 本リポジトリのソースコードは [MIT License](LICENSE)。生成モデル、入力画像、テクスチャ等の素材はそれぞれの利用条件に従い、MIT の対象に一律には含めない。
 
-Tripo の無料プランでの生成物は、生成時点の適用規約に基づき CC0 で利用・公開できることを確認したものに限り、その条件を明記して公開する。規約とヘルプに不整合がある場合は解消を確認するまで公開しない。第三者の知的財産権は別途尊重する。
+Tripo の無料プランでの生成物は、生成時点の適用規約に基づき CC0 で利用・公開できることを確認したものに限り、その条件を明記して公開する。規約とヘルプに不整合がある場合は適用される規約と公開条件を確認し、判断できない場合は公開を保留する。第三者の知的財産権は別途尊重する。
 
 公式情報: [Tripo 利用規約](https://www.tripo3d.ai/terms) / [Legal Center](https://studio.tripo3d.ai/sitehost-legal/legal-center/)
